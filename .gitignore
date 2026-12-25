@@ -1,0 +1,37 @@
+# Keil 构建产物
+Output/
+Bootloader/MDK-ARM/Output/
+**/Objects/
+**/Listings/
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.lnp
+*.map
+*.htm
+*.sct
+*.build_log.htm
+*.uvguix.*
+*.bak
+*.base@*
+
+# 日志与个人调试文件
+*.log
+JLinkLog.txt
+JLinkSettings.ini
+Projects/MDK-ARM/*.txt
+debug.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+
+# 本地 AI/个人工作区元数据
+.trae/
+.codebuddy/
+.screenshots/
